@@ -1,0 +1,9 @@
+pandas
+numpy
+librosa
+pydub
+nibabel
+pydicom
+nltk
+spacy
+rich
